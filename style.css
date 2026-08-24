@@ -98,7 +98,70 @@ body {
     background-color: #004f9e;
 }
 
+.proximos-eventos {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    text-align: center;
+}
+
+.proximos-eventos h2 {
+    font-size: 2rem;
+}
+
+.proximos-eventos > p {
+    color: #555;
+}
+
+.lista-proximos {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    margin-top: 15px;
+}
+
+.proximo-evento {
+    width: 300px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background-color: #fff;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.proximo-evento h3 {
+    font-size: 1.2rem;
+}
+
+.proximo-evento p {
+    color: #555;
+}
+
 @media (max-width: 768px) {
+
+    .lista-proximos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .proximo-evento {
+        width: 100%;
+        max-width: 400px;
+    }
 
     .container {
         padding: 40px 0;
