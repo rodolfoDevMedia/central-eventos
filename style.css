@@ -151,7 +151,75 @@ body {
     color: #555;
 }
 
+.depoimentos {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    text-align: center;
+}
+
+.depoimentos h2 {
+    font-size: 2rem;
+}
+
+.depoimentos > p {
+    color: #555;
+}
+
+.lista-depoimentos {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    margin-top: 15px;
+}
+
+.depoimento {
+    width: 300px;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background-color: #fff;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    text-align: left;
+}
+
+.depoimento p {
+    line-height: 1.6;
+    color: #444;
+    font-style: italic;
+}
+
+.depoimento span {
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: bold;
+}
+
 @media (max-width: 768px) {
+    .lista-depoimentos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .depoimento {
+        width: 100%;
+        max-width: 400px;
+    }
 
     .lista-proximos {
         flex-direction: column;
